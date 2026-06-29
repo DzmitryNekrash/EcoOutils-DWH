@@ -1,0 +1,13 @@
+Repository Structure
+
+EcoOutils-DWH/
+├── .gitignore
+├── README.md
+├── requirements.txt 
+├── 1_create_oltp.sql
+├── 2_oltp_mock_data.py
+├── 3_create_olap.sql
+├── 4_incremental_etl.py
+├── 5_analytical_queries.sql
+└── docs/
+    └── DzmitryNekrash23LR_EcoOutils 2.0_V_04.pdf
